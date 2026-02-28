@@ -6,20 +6,20 @@
     --text-primary: #f0f6fc;
     --text-secondary: #8b949e;
     --text-muted: #5e656d;
-    
+
     /* Accents */
     --accent-color: #58a6ff;
     --accent-hover: #79c0ff;
-    
+
     /* Inputs */
     --input-bg: rgba(13, 17, 23, 0.6);
     --input-border: rgba(255, 255, 255, 0.12);
     --input-focus: #58a6ff;
-    
+
     /* Buttons */
     --btn-bg: #238636;
     --btn-hover: #2ea043;
-    
+
     /* Typography */
     --font-family: 'Outfit', sans-serif;
 }
@@ -69,7 +69,7 @@ body {
     left: -10%;
     width: 55vw;
     height: 55vw;
-    background: radial-gradient(circle, rgba(88,166,255,0.4) 0%, rgba(13,17,23,0) 70%);
+    background: radial-gradient(circle, rgba(88, 166, 255, 0.4) 0%, rgba(13, 17, 23, 0) 70%);
     animation-delay: 0s;
 }
 
@@ -78,7 +78,7 @@ body {
     right: -15%;
     width: 65vw;
     height: 65vw;
-    background: radial-gradient(circle, rgba(163,113,247,0.35) 0%, rgba(13,17,23,0) 70%);
+    background: radial-gradient(circle, rgba(163, 113, 247, 0.35) 0%, rgba(13, 17, 23, 0) 70%);
     animation-delay: -5s;
     animation-direction: alternate-reverse;
 }
@@ -88,15 +88,26 @@ body {
     left: 55%;
     width: 45vw;
     height: 45vw;
-    background: radial-gradient(circle, rgba(46,160,67,0.25) 0%, rgba(13,17,23,0) 70%);
+    background: radial-gradient(circle, rgba(46, 160, 67, 0.25) 0%, rgba(13, 17, 23, 0) 70%);
     animation-delay: -12s;
 }
 
 @keyframes float {
-    0% { transform: translate(0, 0) scale(1) rotate(0deg); }
-    33% { transform: translate(40px, -60px) scale(1.1) rotate(10deg); }
-    66% { transform: translate(-30px, 30px) scale(0.9) rotate(-5deg); }
-    100% { transform: translate(0, 0) scale(1) rotate(0deg); }
+    0% {
+        transform: translate(0, 0) scale(1) rotate(0deg);
+    }
+
+    33% {
+        transform: translate(40px, -60px) scale(1.1) rotate(10deg);
+    }
+
+    66% {
+        transform: translate(-30px, 30px) scale(0.9) rotate(-5deg);
+    }
+
+    100% {
+        transform: translate(0, 0) scale(1) rotate(0deg);
+    }
 }
 
 /* --- Login Container & Glassmorphism --- */
@@ -115,7 +126,7 @@ body {
     border: 1px solid var(--panel-border);
     border-radius: 28px;
     padding: 56px 48px;
-    box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255,255,255,0.05);
+    box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.05);
     /* Entrance Animation */
     opacity: 0;
     transform: translateY(24px) scale(0.98);
@@ -140,8 +151,9 @@ body {
     font-weight: 600;
     margin-bottom: 10px;
     letter-spacing: -0.8px;
-    background: linear-gradient(180deg, #ffffff 0%, rgba(255,255,255,0.7) 100%);
+    background: linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0.7) 100%);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -203,7 +215,7 @@ input[type="password"] {
     font-family: inherit;
     transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
     outline: none;
-    box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 input[type="email"]::placeholder,
@@ -221,7 +233,7 @@ input[type="email"]:focus,
 input[type="password"]:focus {
     border-color: var(--input-focus);
     background: rgba(13, 17, 23, 0.9);
-    box-shadow: 0 0 0 4px rgba(88, 166, 255, 0.15), inset 0 2px 4px rgba(0,0,0,0.1);
+    box-shadow: 0 0 0 4px rgba(88, 166, 255, 0.15), inset 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 /* --- Checkbox Styling --- */
@@ -296,13 +308,13 @@ input[type="checkbox"]:checked::after {
     letter-spacing: 0.3px;
     cursor: pointer;
     transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-    box-shadow: 0 4px 14px rgba(35, 134, 54, 0.25), inset 0 1px 0 rgba(255,255,255,0.1);
+    box-shadow: 0 4px 14px rgba(35, 134, 54, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.1);
 }
 
 .sign-in-btn:hover {
     background: var(--btn-hover);
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(35, 134, 54, 0.35), inset 0 1px 0 rgba(255,255,255,0.1);
+    box-shadow: 0 6px 20px rgba(35, 134, 54, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.1);
 }
 
 .sign-in-btn:active {
